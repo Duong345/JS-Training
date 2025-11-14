@@ -1,0 +1,119 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  justify-content: center;
+  align-items: center;
+}
+.title {
+  text-align: center;
+  padding: 32px 0 8px 0;
+}
+.pricing--table {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.pricing--card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin: 20px;
+  width: 300px;
+  text-align: center;
+}
+.pricing--header {
+  padding: 10px;
+  background-color: black;
+  color: white;
+}
+.pricing--header p:first-child {
+  font-size: 34px;
+  margin: 0;
+}
+.pricing--body {
+  padding: 20px;
+}
+.pricing--body ul {
+  list-style-type: none;
+  padding: 0px;
+  margin: 0;
+}
+.pricing--body ul li {
+  padding: 20px 0;
+}
+.pricing--body ul li:nth-child(odd) {
+  background-color: #f4f6f7;
+}
+.slideshow {
+  position: relative;
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto 40px;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+.slideshow .slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+.slideshow .slide {
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px 0;
+}
+.slideshow .slide .pricing--card {
+  margin: 0;
+}
+.slideshow .prev,
+.slideshow .next {
+  position: absolute;
+  top: 50%;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  border: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  z-index: 5;
+}
+.slideshow .prev:hover,
+.slideshow .next:hover {
+  background-color: rgba(0, 0, 0, 0.75);
+}
+.slideshow .prev {
+  left: 0px;
+}
+.slideshow .next {
+  right: 0px;
+}
+.slideshow .dots {
+  position: absolute;
+  bottom: 2px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 6;
+}
+.slideshow .dots button {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: none;
+  background: #ccc;
+  cursor: pointer;
+  padding: 0;
+}
+.slideshow .dots button.active {
+  background: #007bff;
+}
